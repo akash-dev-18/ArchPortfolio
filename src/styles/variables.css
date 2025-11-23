@@ -1,0 +1,104 @@
+/* Premium Modern Themes */
+
+:root,
+[data-theme='hacker'] {
+    /* Deep Dark Base */
+    --nord0: #0a0f0a;
+    --nord1: #111811;
+    --nord2: #1a251a;
+    --nord3: #243324;
+    --nord4: #e0ffe0;
+    --nord5: #c8ffc8;
+    --nord6: #ffffff;
+
+    /* Vibrant Accents */
+    --nord7: #00ff88;
+    --nord8: #00ffaa;
+    --nord9: #33ffbb;
+    --nord10: #00cc77;
+
+    /* Status Colors */
+    --nord11: #ff4757;
+    --nord12: #ffa502;
+    --nord13: #ffdd59;
+    --nord14: #00ff88;
+
+    --font-mono: 'SF Mono', 'Fira Code', 'Roboto Mono', monospace;
+    --bg-image: none;
+    --crt-opacity: 0.8;
+
+    /* Premium Gradients */
+    --bg-gradient: radial-gradient(ellipse at top, #0f1f0f 0%, #0a0f0a 50%, #000000 100%);
+    --accent-gradient: linear-gradient(135deg, #00ff88 0%, #00ffaa 50%, #00cc77 100%);
+    --glow-color: rgba(0, 255, 170, 0.6);
+    --shadow-color: rgba(0, 255, 170, 0.3);
+    --title-bar-bg: rgba(17, 24, 17, 0.95);
+}
+
+[data-theme='nord'] {
+    /* Soft Arctic Palette */
+    --nord0: #1e2530;
+    --nord1: #2a3142;
+    --nord2: #353d52;
+    --nord3: #404a62;
+    --nord4: #e5e9f0;
+    --nord5: #eceff4;
+    --nord6: #f8fafc;
+
+    /* Cool Blue Accents */
+    --nord7: #7fb4ca;
+    --nord8: #89c0d9;
+    --nord9: #7aa2c7;
+    --nord10: #5e81ac;
+
+    /* Warm Accents */
+    --nord11: #e57373;
+    --nord12: #ffb74d;
+    --nord13: #ffd54f;
+    --nord14: #81c784;
+
+    --font-mono: 'SF Mono', 'Fira Code', 'Roboto Mono', monospace;
+    --bg-image: url("https://images.unsplash.com/photo-1477346611705-65d1883cee1e?q=80&w=2070&auto=format&fit=crop");
+    --crt-opacity: 0;
+
+    /* Premium Gradients */
+    --bg-gradient: radial-gradient(ellipse at top left, #2a3142 0%, #1e2530 50%, #151a24 100%);
+    --accent-gradient: linear-gradient(135deg, #89c0d9 0%, #7aa2c7 50%, #5e81ac 100%);
+    --glow-color: rgba(137, 192, 217, 0.5);
+    --shadow-color: rgba(137, 192, 217, 0.25);
+    --title-bar-bg: rgba(42, 49, 66, 0.95);
+}
+
+[data-theme='vaporwave'] {
+    /* Deep Purple Base */
+    --nord0: #0d0221;
+    --nord1: #1a0b3d;
+    --nord2: #2d1b5e;
+    --nord3: #3d2b6e;
+    --nord4: #f0e6ff;
+    --nord5: #ffd6ff;
+    --nord6: #ffffff;
+
+    /* Neon Accents */
+    --nord7: #ff6ec7;
+    --nord8: #00ffff;
+    --nord9: #ff00ff;
+    --nord10: #ff0099;
+
+    /* Vibrant Status */
+    --nord11: #ff0066;
+    --nord12: #ffaa00;
+    --nord13: #ffff00;
+    --nord14: #00ffcc;
+
+    --font-mono: 'SF Mono', 'Courier New', monospace;
+    --bg-image: url("https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=2070&auto=format&fit=crop");
+    --crt-opacity: 0.2;
+
+    /* Premium Gradients */
+    --bg-gradient: radial-gradient(ellipse at bottom, #2d1b5e 0%, #1a0b3d 40%, #0d0221 100%);
+    --accent-gradient: linear-gradient(135deg, #ff00ff 0%, #00ffff 50%, #ff6ec7 100%);
+    --glow-color: rgba(255, 0, 255, 0.7);
+    --shadow-color: rgba(0, 255, 255, 0.4);
+    --title-bar-bg: rgba(26, 11, 61, 0.95);
+}
